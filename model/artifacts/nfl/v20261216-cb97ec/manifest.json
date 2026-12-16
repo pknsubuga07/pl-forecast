@@ -1,0 +1,96 @@
+{
+  "version": "v20261216-cb97ec",
+  "sport": "nfl",
+  "trained_at": "2026-12-16T02:13:39.861102+00:00",
+  "n_train": 6707,
+  "train_from": "2002-09-06T00:30:00Z",
+  "train_to": "2026-12-15T01:15:00Z",
+  "hyperparams": {
+    "elo": {
+      "k": 20,
+      "home_adv": 35,
+      "season_regression": 0.5
+    },
+    "ridge_alpha": 100.0,
+    "gbm": {
+      "learning_rate": 0.05,
+      "max_iter": 300,
+      "max_depth": 1,
+      "min_samples_leaf": 100,
+      "l2_regularization": 1.0
+    },
+    "ensemble_weights": {
+      "elo": 0.1,
+      "margin": 0.75,
+      "gbm": 0.15
+    },
+    "validation_seasons": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ],
+    "test_seasons": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "features": [
+    "elo_home",
+    "elo_away",
+    "elo_diff",
+    "neutral",
+    "playoff",
+    "margin_s_h",
+    "margin_s_a",
+    "margin_l_h",
+    "margin_l_a",
+    "pf_l_h",
+    "pf_l_a",
+    "pa_l_h",
+    "pa_l_a",
+    "venue_margin_h",
+    "venue_margin_a",
+    "std_winpct_h",
+    "std_winpct_a",
+    "std_margin_h",
+    "std_margin_a",
+    "season_game",
+    "rest_h",
+    "rest_a",
+    "qb_change_h",
+    "qb_change_a"
+  ],
+  "neutral_values": {
+    "elo_home": 1505.2448713752697,
+    "elo_away": 1504.6960354242974,
+    "elo_diff": 0.548835950972353,
+    "neutral": 0.014909795735798419,
+    "playoff": 0.041151036230803635,
+    "margin_s_h": -0.1092812067107896,
+    "margin_s_a": 0.3106689203032166,
+    "margin_l_h": 0.06804920243959652,
+    "margin_l_a": 0.11902658266748617,
+    "pf_l_h": 22.36668059465165,
+    "pf_l_a": 22.362083845523458,
+    "pa_l_h": 22.298631392212055,
+    "pa_l_a": 22.24305726285597,
+    "venue_margin_h": 2.3276547761109216,
+    "venue_margin_a": -2.311772940580369,
+    "std_winpct_h": 0.50370607594423,
+    "std_winpct_a": 0.5154637228523755,
+    "std_margin_h": 0.1191805050213885,
+    "std_margin_a": 0.4486914476458442,
+    "season_game": 7.938869837483226,
+    "rest_h": 7.911965421698723,
+    "rest_a": 7.875353693487733,
+    "qb_change_h": 0.19680930371253913,
+    "qb_change_a": 0.1932309527359475
+  },
+  "python": "3.14.10",
+  "sklearn": "1.9.1"
+}
