@@ -1,0 +1,96 @@
+{
+  "version": "v20261229-df4c71",
+  "sport": "nba",
+  "trained_at": "2026-12-29T14:55:00.741018+00:00",
+  "n_train": 15924,
+  "train_from": "2014-10-29T00:00:00Z",
+  "train_to": "2026-12-29T03:30:00Z",
+  "hyperparams": {
+    "elo": {
+      "k": 8,
+      "home_adv": 40,
+      "season_regression": 0.4
+    },
+    "ridge_alpha": 100.0,
+    "gbm": {
+      "learning_rate": 0.03,
+      "max_iter": 200,
+      "max_depth": 2,
+      "min_samples_leaf": 100,
+      "l2_regularization": 1.0
+    },
+    "ensemble_weights": {
+      "elo": 0.35,
+      "margin": 0.5,
+      "gbm": 0.15
+    },
+    "validation_seasons": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ],
+    "test_seasons": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "features": [
+    "elo_home",
+    "elo_away",
+    "elo_diff",
+    "neutral",
+    "playoff",
+    "margin_s_h",
+    "margin_s_a",
+    "margin_l_h",
+    "margin_l_a",
+    "pf_l_h",
+    "pf_l_a",
+    "pa_l_h",
+    "pa_l_a",
+    "venue_margin_h",
+    "venue_margin_a",
+    "std_winpct_h",
+    "std_winpct_a",
+    "std_margin_h",
+    "std_margin_a",
+    "season_game",
+    "rest_h",
+    "rest_a",
+    "b2b_h",
+    "b2b_a"
+  ],
+  "neutral_values": {
+    "elo_home": 1507.2916724445747,
+    "elo_away": 1507.5513035587292,
+    "elo_diff": -0.2596311141543514,
+    "neutral": 0.0021351419241396634,
+    "playoff": 0.06279829188646069,
+    "margin_s_h": -0.11237987563595252,
+    "margin_s_a": 0.09526980337960926,
+    "margin_l_h": -0.04482130519439736,
+    "margin_l_a": 0.01704880959859289,
+    "pf_l_h": 109.57617821326131,
+    "pf_l_a": 109.66912494503424,
+    "pa_l_h": 109.6209995184557,
+    "pa_l_a": 109.65207613543564,
+    "venue_margin_h": 2.2611069245583186,
+    "venue_margin_a": -2.2963702587289627,
+    "std_winpct_h": 0.5077005007542358,
+    "std_winpct_a": 0.5111070771930151,
+    "std_margin_h": 0.23755202529746988,
+    "std_margin_a": 0.35008312555821924,
+    "season_game": 41.94951017332328,
+    "rest_h": 2.203536067152307,
+    "rest_a": 2.0851866679226325,
+    "b2b_h": 0.13796784727455413,
+    "b2b_a": 0.2081135393117307
+  },
+  "python": "3.14.11",
+  "sklearn": "1.9.1"
+}
